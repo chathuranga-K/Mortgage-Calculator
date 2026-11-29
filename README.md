@@ -92,7 +92,7 @@ Mortgage: $599.55
 
 The monthly payment is calculated as:
 
-$$M = P \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+$M = P \times \frac{r(1 + r)^n}{(1 + r)^n - 1}$
 
 | Symbol | Meaning | Variable in code |
 |---|---|---|
